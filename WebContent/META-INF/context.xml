@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Context>
+	<Resource name="jdbc/fiorazon1"
+		auth="Container"
+		driverClassName="com.mysql.jdbc.Driver"
+		type="javax.sql.DataSource"
+		username="root"
+		password="aurora96"
+		url="jdbc:mysql://localhost:3306/fiorazon1"/>
+</Context>
